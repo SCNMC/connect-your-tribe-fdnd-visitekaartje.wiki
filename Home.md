@@ -17,6 +17,8 @@ Om tot een idee voor een redesign te komen ben ik gaan zoeken naar inspiratie op
 ![](https://raw.githubusercontent.com/SCNMC/connect-your-tribe-fdnd-visitekaartje/main/docs/HXH.jpeg)
 
 ###  Digitale schets:
+![](https://raw.githubusercontent.com/SCNMC/connect-your-tribe-fdnd-visitekaartje/main/docs/Schermafbeelding%202022-02-09%20om%2013.14.44.png 
+) 
 
 
 

@@ -3,6 +3,7 @@ Welcome to the connect-your-tribe-fdnd-visitekaartje wiki!
 
 ## 🔬 Analyseren 
 
+In deze fase ben ik aller eerst gaan onderzoeken wat de opdracht inhoud. Omdat dit een nieuw semester is waarbij we met een api gaan werken, ben ik begonnen met opzoeken wat dit inhoudt. Ik ben daarna gaan kijken hoe ik de data van de api kan baseren op een nieuw design van mijn visitekaartje. Nadat ik alle info had opgezocht ben ik gaan designen.
 
 
 

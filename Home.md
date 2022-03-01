@@ -9,7 +9,7 @@ In deze fase ben ik aller eerst gaan onderzoeken wat de opdracht inhoud. Omdat d
 
 ## ✏️ Ontwerpen
 
-Om tot een idee voor een redesign te komen ben ik gaan zoeken naar inspiratie op het internet. Ik ben uiteindelijk gekomen op een license card geïnspireerd op een design van een een serie. Ik heb besloten om dit na te gaan maken. Ik ben allereerst begonnen met schetsen op papier en daarna vervolgens op figma.
+Om tot een idee voor een redesign te komen ben ik gaan zoeken naar inspiratie op het internet. Ik ben uiteindelijk gekomen op een license card geïnspireerd op een design van een serie. Ik heb besloten om dit na te gaan maken. Ik ben allereerst begonnen met schetsen op papier en daarna vervolgens op figma.
 
 
     
@@ -26,6 +26,8 @@ Om tot een idee voor een redesign te komen ben ik gaan zoeken naar inspiratie op
 
 ## ⚒️ Bouwen 
 
+Ik ben begonnen met een eerste versie te maken op codepen. Hierdoor kan ik experimenteren voordat ik het ga bouwen in VS code. De eerste
+ 
  
 
 ## 🖥️ Integreren 

@@ -26,7 +26,7 @@ Om tot een idee voor een redesign te komen ben ik gaan zoeken naar inspiratie op
 
 ## ⚒️ Bouwen 
 
-Ik ben begonnen met een eerste versie te maken op codepen. Hierdoor kan ik experimenteren voordat ik het ga bouwen in VS code. De eerste
+Ik ben begonnen met een eerste versie te maken op codepen. Hierdoor kan ik experimenteren voordat ik het ga bouwen in VS code. ik ben begonnen met de front-end te maken van het visitekaartje. Ik heb tijdens het namaken van de kaart geen problemen ondervonden. Het maken van het visitekaartje ging vrij gemakkelijk. Om de data uit de api te halen had ik wat hulp nodig omdat ik hiermee nog nooit gewerkt had.
  
  
 

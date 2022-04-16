@@ -22,6 +22,9 @@ De keuze waarom ik heb gekozen voor dit ontwerp was omdat ik de verhouding van k
 ![](https://raw.githubusercontent.com/SCNMC/connect-your-tribe-fdnd-visitekaartje/main/docs/Schermafbeelding%202022-02-09%20om%2013.14.44.png 
 ) 
 
+### Breakdown schets:
+
+
 
 
 

@@ -10,7 +10,7 @@ In deze fase ben ik aller eerst gaan onderzoeken wat de opdracht inhoud. Omdat d
 ## ✏️ Ontwerpen
 
 Om tot een idee voor een redesign te komen ben ik gaan zoeken naar inspiratie op het internet. Ik ben uiteindelijk gekomen op een license card geïnspireerd op een design van een serie. Ik heb besloten om dit na te gaan maken. Ik ben allereerst begonnen met schetsen op papier en daarna vervolgens op figma. 
-De keuze waarom ik heb gekozen voor dit ontwerp was omdat ik de verhouding van kleuren goed bij elkaar vind passen. De letter zijn duidelijk te lezen op het blauwe gedeelde van de kaart. Ook vind ik de hiërarchie op dit kaart duidelijk. De naam van degene op het visitekaartje zie je als eerst en daarna pas de overige informatie
+De keuze waarom ik heb gekozen voor dit ontwerp was omdat ik de verhouding van kleuren goed bij elkaar vind passen. De letter zijn duidelijk te lezen op het blauwe gedeelde van de kaart. Ook vind ik de hiërarchie op dit kaart duidelijk. De naam van degene op het visitekaartje zie je als eerste foto en de naam en daarna pas de overige informatie
 
 
     

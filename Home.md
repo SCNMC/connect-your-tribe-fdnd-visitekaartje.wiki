@@ -23,6 +23,7 @@ De keuze waarom ik heb gekozen voor dit ontwerp was omdat ik de verhouding van k
 ) 
 
 ### Breakdown schets:
+![IMG_8538](https://user-images.githubusercontent.com/90189750/163680565-60ae9d7b-ec5c-4413-a06c-9c6b7baf311e.JPG)
 
 
 
